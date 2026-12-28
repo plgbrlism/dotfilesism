@@ -1,0 +1,119 @@
+:root {
+  --stacking-bg: rgba(8, 10, 14, 0.35);
+  --content-bg: rgba(8, 10, 14, 0.55);
+  --card-bg: rgba(12, 15, 20, 0.65);
+  --card-bg-dark: rgba(6, 8, 11, 0.78);
+}
+
+@-moz-document url-prefix("about:") {
+  html, body {
+    background: transparent !important;
+    scrollbar-width: none !important;
+  }
+}
+
+@-moz-document url-prefix("about:config") {
+  #prefs {
+    background: var(--content-bg) !important;
+  }
+  #prefs tr {
+    background: var(--card-bg-dark) !important;
+  }
+  #prefs tr.odd {
+    background: var(--card-bg) !important;
+  }
+}
+
+@-moz-document url-prefix("about:addons") {
+  .sticky-container,
+  .sticky-container > * {
+    background: transparent !important;
+  }
+  .card.addon {
+    background: var(--card-bg) !important;
+  }
+}
+
+@-moz-document domain("youtube.com") {
+  :root {
+    --yt-spec-base-background: rgba(8, 10, 14, 0.42) !important;
+    --yt-spec-raised-background: rgba(12, 15, 20, 0.58) !important;
+    --yt-spec-menu-background: rgba(10, 12, 16, 0.78) !important;
+    --yt-spec-badge-chip-background: rgba(255, 255, 255, 0.08) !important;
+    --yt-spec-brand-background-solid: rgba(8, 10, 14, 0.55) !important;
+    --app-drawer-content-container-background-color: rgba(8, 10, 14, 0.55) !important;
+    --dark-theme-background-color: rgba(8, 10, 14, 0.42) !important;
+    --paper-dialog-background-color: rgba(10, 12, 16, 0.82) !important;
+    --paper-listbox-background-color: rgba(10, 12, 16, 0.82) !important;
+    --paper-menu-background-color: rgba(10, 12, 16, 0.82) !important;
+  }
+
+  html,
+  html[dark],
+  body,
+  ytd-app,
+  #content,
+  #page-manager,
+  ytd-browse,
+  ytd-two-column-browse-results-renderer,
+  ytd-rich-grid-renderer,
+  ytd-watch-flexy,
+  #background,
+  #masthead-container,
+  #masthead {
+    background: transparent !important;
+  }
+
+  #guide-inner-content,
+  tp-yt-app-drawer #contentContainer,
+  ytd-rich-grid-media #dismissible,
+  ytd-compact-video-renderer,
+  ytd-comment-thread-renderer {
+    background-color: rgba(8, 10, 14, 0.45) !important;
+  }
+
+  #guide-inner-content {
+    scrollbar-width: none !important;
+  }
+
+  video,
+  .html5-video-player {
+    background-color: #000000 !important;
+  }
+}
+
+@-moz-document domain("reddit.com") {
+  header {
+    background-color: var(--card-bg) !important;
+  }
+  body, html, .bg-neutral-background, .threadline, reddit-sidebar-nav, shreddit-post, aside, .reddit-search-bar, comment-body-header, shreddit-comment-tree {
+    background-color: transparent !important;
+  }
+}
+
+@-moz-document domain("google.com") {
+  .sfbg {
+    background-color: var(--card-bg) !important;
+  }
+  body, html, div#search > *, .g, .appbar, div#rso > div {
+    background-color: transparent !important;
+  }
+}
+
+@-moz-document domain("github.com") {
+  body, html, header, #repository-container-header, .bgColor-muted, section, .search-results-page {
+    background-color: transparent !important;
+  }
+}
+
+@-moz-document domain("chatgpt.com") {
+  :root {
+    --main-surface-primary: var(--content-bg) !important;
+    --main-surface-secondary: var(--stacking-bg) !important;
+    --sidebar-surface-primary: var(--content-bg) !important;
+    --text-quaternary: rgba(255, 255, 255, 0.6) !important;
+  }
+  .overflow-y-auto {
+    scrollbar-width: none !important;
+  }
+}

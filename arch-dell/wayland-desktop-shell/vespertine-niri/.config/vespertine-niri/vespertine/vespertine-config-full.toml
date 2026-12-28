@@ -615,11 +615,13 @@ scale = 1.0
     volume_output = true
     wifi = true
 
-[plugin_settings]
+[plugin_settings."noctalia/mpvpaper"]
+picker_placement = "floating"
+video_directory = "/home/paul/Pictures/git-wp/walls/animated"
 
 [plugins]
 auto_update = "none"
-enabled = []
+enabled = [ "noctalia/mpvpaper" ]
 
     [[plugins.source]]
     enabled = true
@@ -971,7 +973,7 @@ show_when_unavailable = true
 type = "brightness"
 
 [widget.control-center]
-glyph = "spider-filled"
+glyph = "clover-filled"
 type = "control-center"
 
 [widget.cpu]

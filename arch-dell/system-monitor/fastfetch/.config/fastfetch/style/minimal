@@ -7,7 +7,7 @@
     	"3": "35 ",
     	},
     "type": "auto",   // use distro logo or "none" if you want it blank
-    "source": "~/.config/fastfetch/custom/vellum",
+    "source": "~/.config/fastfetch/custom/solitude",
     //"source": "none",
     "position": "top",
     "padding": {

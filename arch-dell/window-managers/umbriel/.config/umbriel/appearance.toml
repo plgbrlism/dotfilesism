@@ -1,0 +1,30 @@
+# Appearance, colors, and compositor fonts
+
+[appearance]
+border_width = 0
+outer_border_width = 0
+corner_radius = 12
+prefer_no_csd = true
+
+[appearance.shadow]
+enabled = false
+
+[appearance.blur]
+enabled = false
+
+[appearance.title_bar]
+font = "JetBrainsMono Nerd Font 10"
+
+[appearance.tab_bar]
+font = "JetBrainsMono Nerd Font 10"
+
+[colors]
+insert_hint = "#7ea9bccc"
+
+[colors.border]
+focused = "#7ea9bcff"
+unfocused = "#41484bff"
+
+[colors.tab_bar]
+active = "#7fabbd"
+urgent = "#ff7b6e"

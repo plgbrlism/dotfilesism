@@ -1,0 +1,12 @@
+# ~/.config/umbriel/config.toml
+
+[include]
+files = [
+  "general.toml",
+  "autostart.toml",
+  "input.toml",
+  "layout.toml",
+  "appearance.toml",
+  "window-rules.toml",
+  "keybinds.toml",
+]

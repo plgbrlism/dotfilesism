@@ -1,8 +1,8 @@
-#  __   __     ___ ___            
-# |  \ |__) | |__   |  |  |  |\/| 
-# |__/ |  \ | |     |  |/\|  |  | 
-# 
-                                
+#  __   __     ___ ___
+# |  \ |__) | |__   |  |  |  |\/|
+# |__/ |  \ | |     |  |/\|  |  |
+#
+
 # general
 mod_key = "super"
 focus_follows_mouse = true
@@ -13,7 +13,7 @@ window_placement = "auto"
 autostart = [
     "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=driftwm QT_QPA_PLATFORMTHEME",
     "systemctl --user start xdg-desktop-portal-gtk",
-    "NOCTALIA_CONFIG_HOME=$HOME/.config/noctalia-drift NOCTALIA_STATE_HOME=$HOME/.local/state/noctalia-drift noctalia",
+    "VESPERTINE_CONFIG_HOME=$HOME/.config/vespertine-drift VESPERTINE_STATE_HOME=$HOME/.local/state/vespertine-drift vespertine",
 ]
 
 # environment
@@ -33,11 +33,11 @@ auto_navigate_on_click = true
 # decorations
 [decorations]
 default_mode = "minimal"
-border_width = 0        
+border_width = 0
 corner_radius = 12
 shadow = true
 blur = true
-opacity = 0.8                   
+opacity = 0.8
 opacity_focused = 1.0
 
 [background]
@@ -76,15 +76,15 @@ position = [1366, 0]
 "mod+return" = "exec ~/.local/bin/dispatch terminal"
 "mod+e"      = "exec ~/.local/bin/dispatch file-manager"
 "mod+y"      = "exec ~/.local/bin/dispatch terminal-fm"
-"mod+r"      = "spawn noctalia msg panel-toggle launcher"
-"mod+w"      = "spawn noctalia msg panel-toggle wallpaper"
-"mod+escape" = "spawn noctalia msg panel-toggle session"
-"mod+space"  = "spawn noctalia msg panel-toggle control-center"
-"alt+tab"    = "spawn noctalia msg window-switcher"
+"mod+r"      = "spawn vespertine msg panel-toggle launcher"
+"mod+w"      = "spawn vespertine msg panel-toggle wallpaper"
+"mod+escape" = "spawn vespertine msg panel-toggle session"
+"mod+space"  = "spawn vespertine msg panel-toggle control-center"
+"alt+tab"    = "spawn vespertine msg window-switcher"
 
 # window management
-"mod+c" = "close-window"           
-"mod+f" = "toggle-fullscreen"      
+"mod+c" = "close-window"
+"mod+f" = "toggle-fullscreen"
 "mod+v" = "toggle-pin-to-screen"
 "mod+g" = "fit-window"
 "mod+m" = "quit"
@@ -114,7 +114,7 @@ position = [1366, 0]
 "3-finger-pinch" = "none"
 "4-finger-pinch" = "zoom"
 
-# explicit empty bookmark 
+# explicit empty bookmark
 [navigation.bookmarks]
 
 [session]

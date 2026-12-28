@@ -1,0 +1,10 @@
+# Input and touchpad settings
+
+[input.focus]
+follows_mouse = "sloppy"
+
+[input.touchpad]
+natural_scroll = true
+tap = true
+tap_button_map = "left_middle_right"
+disable_while_typing = true

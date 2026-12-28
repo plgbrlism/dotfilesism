@@ -1,0 +1,129 @@
+:root {
+  --chrome-dark-shade: rgba(10, 12, 16, 0.58);
+  --chrome-tab-hover: rgba(255, 255, 255, 0.08);
+  --chrome-tab-active: rgba(255, 255, 255, 0.14);
+}
+
+:root {
+  appearance: -moz-sidebar !important;
+  html, body {
+    background: transparent !important;
+  }
+}
+
+:root:not([windowtype="Toolkit:PictureInPicture"], [inDOMFullscreen]) {
+  body > *,
+  #browser > *:not(#sidebar-launcher-splitter),
+  #sidebar-main > *,
+  #navigator-toolbox > * {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    border: none !important;
+  }
+
+  /* Main browser body shade */
+  #browser {
+    gap: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: var(--chrome-dark-shade) !important;
+    border: none !important;
+  }
+
+  /* Keep sidebar/content transparent so #browser's single shade isn't doubled */
+  #sidebar-main,
+  .browserContainer,
+  #tabbrowser-tabpanels {
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #vertical-tabs {
+    padding-top: 0 !important;
+  }
+
+  /* Top window/tab/nav toolbox matches the exact same body shade */
+  #navigator-toolbox {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: var(--chrome-dark-shade) !important;
+    border: none !important;
+  }
+
+  /* Inner toolbars & window control buttons stay transparent so shade matches 1:1 */
+  #navigator-toolbox > *,
+  #TabsToolbar,
+  #nav-bar,
+  #PersonalToolbar,
+  .titlebar-buttonbox-container,
+  .titlebar-buttonbox,
+  .titlebar-button {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin-top: 0 !important;
+  }
+}
+
+[collapsed="true"] {
+  display: none !important;
+}
+
+#sidebar-launcher-splitter {
+  width: 6px !important;
+  background: transparent !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#sidebar-launcher-splitter:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+#vertical-pinned-tabs-container,
+scrollbox {
+  scrollbar-width: none !important;
+}
+
+/* Tab states */
+#tabbrowser-tabs tab .tab-background {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+#tabbrowser-tabs tab[selected="true"] .tab-background {
+  background: var(--chrome-tab-active) !important;
+}
+
+#tabbrowser-tabs tab[pending="true"] .tab-background {
+  background: rgba(0, 0, 0, 0.2) !important;
+}
+
+#tabbrowser-tabs tab:hover .tab-background {
+  background: var(--chrome-tab-hover) !important;
+}
+
+/* Window control button hover states */
+.titlebar-button:hover {
+  background: var(--chrome-tab-hover) !important;
+}
+
+.titlebar-close:hover {
+  background: rgba(232, 17, 35, 0.75) !important;
+}
+
+.devtools-toolbox-bottom-iframe {
+  clip-path: none !important;
+  background: transparent !important;
+}
+
+splitter[class*="devtools"] {
+  display: none !important;
+}

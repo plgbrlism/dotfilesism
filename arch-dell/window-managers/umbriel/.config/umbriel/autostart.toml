@@ -1,0 +1,8 @@
+# Session autostart commands
+
+[general]
+autostart = [
+  "VESPERTINE_CONFIG_HOME=$HOME/.config/vespertine-niri VESPERTINE_STATE_HOME=$HOME/.local/state/vespertine-niri vespertine",
+  "kanshi",
+  "sudo /usr/sbin/powertop --auto-tune",
+]

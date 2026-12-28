@@ -1,0 +1,8 @@
+# General session settings
+
+[general]
+xwayland = true
+show_cheatsheet = false
+
+[hot_corners.top_left]
+enabled = false

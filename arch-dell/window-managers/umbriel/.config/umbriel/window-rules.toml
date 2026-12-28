@@ -1,0 +1,15 @@
+# Window rules
+
+# Keep niri's open-maximized behavior.
+[[window_rule]]
+default_maximize = true
+
+# Niri floating border: 1px border + 2px focused ring.
+[[window_rule]]
+match.is_floating = true
+border_width = 1
+
+[[window_rule]]
+match.is_floating = true
+match.is_focused = true
+border_width = 3

@@ -1,0 +1,96 @@
+# Keybinds
+
+[keybinds]
+# Launcher & apps
+"Super+Return" = { action = "spawn ~/.local/bin/dispatch terminal", repeat = false }
+"Super+E" = { action = "spawn ~/.local/bin/dispatch file-manager", repeat = false }
+"Super+Y" = { action = "spawn ~/.local/bin/dispatch terminal-fm", repeat = false }
+"Super+R" = { action = "spawn vespertine msg panel-toggle launcher", repeat = false }
+"Super+W" = { action = "spawn vespertine msg panel-toggle wallpaper", repeat = false }
+"Super+Escape" = { action = "spawn vespertine msg panel-toggle session", repeat = false }
+"Super+Space" = { action = "spawn vespertine msg panel-toggle control-center", repeat = false }
+
+# Screenshots via Vespertine
+"Print" = { action = "spawn vespertine msg screenshot-fullscreen", repeat = false }
+"Shift+Print" = { action = "spawn vespertine msg screenshot-region", repeat = false }
+"Alt+Print" = { action = "spawn vespertine msg screenshot-fullscreen pick", repeat = false }
+
+# Focus
+"Super+H" = "window-focus-left"
+"Super+L" = "window-focus-right"
+"Super+K" = "workspace-previous"
+"Super+J" = "workspace-next"
+
+"Super+WheelUp" = { action = "workspace-previous", cooldown_ms = 200 }
+"Super+WheelDown" = { action = "workspace-next", cooldown_ms = 200 }
+"Super+WheelLeft" = { action = "window-focus-left", cooldown_ms = 200 }
+"Super+WheelRight" = { action = "window-focus-right", cooldown_ms = 200 }
+
+# Window management
+"Super+C" = { action = "window-close", repeat = false }
+"Super+F" = { action = "window-toggle-fullscreen", repeat = false }
+"Super+Shift+F" = { action = "window-toggle-maximize", repeat = false }
+"Super+V" = { action = "window-toggle-floating", repeat = false }
+"Super+Shift+V" = { action = "window-focus-switch-floating", repeat = false }
+"Super+M" = { action = "session-quit", repeat = false }
+
+"Super+Up" = "window-consume-or-expel-left"
+"Super+Left" = "window-consume-or-expel-right"
+
+"Super+Shift+Equal" = "window-cycle-primary-extent"
+"Super+Shift+Minus" = "window-cycle-primary-extent-back"
+"Super+Ctrl+Equal" = "window-cycle-secondary-extent"
+"Super+Ctrl+Minus" = "window-cycle-secondary-extent-back"
+
+# Window swapping
+"Super+BracketLeft" = "window-swap-left"
+"Super+BracketRight" = "window-swap-right"
+
+# Move columns
+"Super+Shift+H" = "column-move-left"
+"Super+Shift+L" = "column-move-right"
+"Super+Shift+J" = "column-move-to-workspace-next"
+"Super+Shift+K" = "column-move-to-workspace-previous"
+
+# Overview
+"Super+O" = { action = "overview-toggle", repeat = false }
+
+# Workspaces
+"Super+1" = "workspace-switch --index 1"
+"Super+2" = "workspace-switch --index 2"
+"Super+3" = "workspace-switch --index 3"
+"Super+4" = "workspace-switch --index 4"
+"Super+5" = "workspace-switch --index 5"
+"Super+6" = "workspace-switch --index 6"
+"Super+7" = "workspace-switch --index 7"
+"Super+8" = "workspace-switch --index 8"
+"Super+9" = "workspace-switch --index 9"
+"Super+0" = "workspace-switch --index 10"
+
+"Super+Shift+1" = "column-move-to-workspace --index 1"
+"Super+Shift+2" = "column-move-to-workspace --index 2"
+"Super+Shift+3" = "column-move-to-workspace --index 3"
+"Super+Shift+4" = "column-move-to-workspace --index 4"
+"Super+Shift+5" = "column-move-to-workspace --index 5"
+"Super+Shift+6" = "column-move-to-workspace --index 6"
+"Super+Shift+7" = "column-move-to-workspace --index 7"
+"Super+Shift+8" = "column-move-to-workspace --index 8"
+"Super+Shift+9" = "column-move-to-workspace --index 9"
+"Super+Shift+0" = "column-move-to-workspace --index 10"
+
+# Cheatsheet
+"Super+Shift+Slash" = { action = "cheatsheet-toggle", repeat = false }
+
+# Window switcher
+"Alt+Tab" = "window-switcher-hold"
+"Alt+Shift+Tab" = "window-switcher-hold reverse"
+
+# Media, volume & brightness via Vespertine
+"XF86AudioRaiseVolume" = { action = "spawn vespertine msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn vespertine msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn vespertine msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn vespertine msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn vespertine msg media next", allow_when_locked = true, repeat = false }
+"XF86AudioPrev" = { action = "spawn vespertine msg media previous", allow_when_locked = true, repeat = false }
+"XF86MonBrightnessUp" = { action = "spawn vespertine msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn vespertine msg brightness-down", allow_when_locked = true }

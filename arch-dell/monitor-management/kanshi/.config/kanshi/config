@@ -1,11 +1,11 @@
 # ~~ kanshi ~
 # automated screen resolution profiling daemon for wayland
 
-profile eDP-1 {
-    output eDP-1 mode 1366x768@60Hz
+profile laptop-only {
+    output eDP-1 enable mode 1366x768@60.003 position 0,0 scale 1.0
 }
 
-profile dual {
-    output eDP-1 mode 1366x768@60Hz position 0,0
-    output HDMI-A-1 mode 1366x768@59.79Hz position 1366,0
+profile universal-hdmi {
+    output HDMI-A-1 enable mode 1920x1080@60.000 position 0,0 scale 1.0
+    output eDP-1 enable mode 1366x768@60.003 position 277,1080 scale 1.0
 }
