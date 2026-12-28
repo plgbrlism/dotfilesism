@@ -1,4 +1,4 @@
-# upstream theme source, cloned by setup-gtk.sh - only reload.sh + bckp tracked
+# upstream theme source is cloned to ~/.local/share/mac-tahoe by setup-gtk.sh
 mac-tahoe/MacTahoe-gtk-theme/
 *.pack
 *.mp4

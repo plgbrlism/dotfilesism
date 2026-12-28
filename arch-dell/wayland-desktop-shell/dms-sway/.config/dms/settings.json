@@ -469,7 +469,7 @@
   "widgetColorMode": "colorful",
   "lockScreenWallpaperFillMode": "Fill",
   "iconThemeDark": "System Default",
-  "customThemeFile": "/home/paul/.config/dms/palettes/rizzoo.json",
+  "customThemeFile": "~/.config/dms/palettes/rizzoo.json",
   "clipboardSize": "compact",
   "powerMenuActions": [
     "reboot",

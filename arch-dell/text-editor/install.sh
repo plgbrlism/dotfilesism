@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# pkgs: micro
-sudo pacman -S --needed --noconfirm micro
+source "$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/lib.sh"
+module_install "text-editor" "$@"

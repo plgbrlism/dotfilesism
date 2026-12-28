@@ -14,8 +14,7 @@ apps/cli/peaclock/.peaclock/history
 **/qt6ct/colors/dynamic.conf
 **/Kvantum/KvMaterial/KvMaterial.svg
 **/Kvantum/KvMaterial/KvMaterial.kvconfig
-**/noctalia/palettes/rizzoo.json
-**/dms/palettes/rizzoo.json
+**/palettes/rizzoo.json
 **/btop/themes/dynamic.theme
 **/zed/themes/dynamic.json
 .peaclock/config
@@ -42,6 +41,7 @@ __pycache__/
 
 # editor / tool backups - never track
 *.bak
+*.bakk
 *~
 *.orig
 *.swp

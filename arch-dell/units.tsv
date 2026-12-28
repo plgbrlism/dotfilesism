@@ -1,0 +1,30 @@
+# unit|module|app|pacman|aur|local|stowdir|stowpkgs|hook
+# package fields use space-separated names, '-' means none.
+# hook is a script path relative to the module directory; '-' uses stow instead.
+dynamic-theme-management/rizzoo|dynamic-theme-management|rizzoo|-|-|rizzoo|.|rizzoo|-
+file-management/yazi|file-management|yazi|yazi|-|-|.|yazi|-
+integrated-development-env/nvim|integrated-development-env|nvim|neovim|-|-|.|nvim|-
+integrated-development-env/zed|integrated-development-env|zed|zed|-|-|.|zed|-
+monitor-management/kanshi|monitor-management|kanshi|kanshi|-|-|.|kanshi|-
+shell-prompt/starship|shell-prompt|starship|starship|-|-|.|starship|-
+shell-startup|shell-startup||-|-|-|.|dot-profile dot-xinitrc dot-xprofile dot-zprofile|-
+system-monitor/btop|system-monitor|btop|btop|-|-|.|btop|-
+system-monitor/fastfetch|system-monitor|fastfetch|fastfetch|-|-|.|fastfetch|-
+system-themes/qt|system-themes|qt|qt5ct qt6ct kvantum kvantum-qt5|-|-|qt|qt5 qt6 kvantum|-
+system-themes/gtk|system-themes|gtk|git sassc glib2|-|-|-|-|gtk/setup-gtk.sh
+system-themes/firefox|system-themes|firefox|-|-|-|-|-|firefox/setup-firefox.sh
+terminal-emulator/foot|terminal-emulator|foot|foot|-|-|.|foot|-
+terminal-emulator/kitty|terminal-emulator|kitty|kitty|-|-|.|kitty|-
+text-editor/micro|text-editor|micro|micro|-|-|.|micro|-
+wayland-desktop-shell/dms-sway|wayland-desktop-shell|dms-sway|dux-shell|-|-|.|dms-sway|-
+wayland-desktop-shell/noctalia|wayland-desktop-shell|noctalia|noctalia|-|-|.|noctalia|-
+wayland-desktop-shell/noctalia-drift|wayland-desktop-shell|noctalia-drift|noctalia|-|-|.|noctalia-drift|-
+wayland-desktop-shell/noctalia-niri|wayland-desktop-shell|noctalia-niri|noctalia|-|-|.|noctalia-niri|-
+wayland-desktop-shell/noctalia-sway|wayland-desktop-shell|noctalia-sway|noctalia|-|-|.|noctalia-sway|-
+wayland-desktop-shell/vespertine-niri|wayland-desktop-shell|vespertine-niri|-|-|vespertine|.|vespertine-niri|-
+window-managers/niri|window-managers|niri|niri grim slurp wl-clipboard xwayland-satellite xorg-xwayland|-|vespertine|.|niri dispatcher|-
+window-managers/sway|window-managers|sway|swaylock dux-shell grim slurp wl-clipboard xwayland-satellite xorg-xwayland|swayfx|i3-qol|.|sway dispatcher|-
+window-managers/umbriel|window-managers|umbriel|kanshi grim slurp wl-clipboard xwayland-satellite xorg-xwayland|umbriel-git xdg-desktop-portal-umbriel-git|vespertine|.|umbriel dispatcher|-
+window-managers/drift|window-managers|drift|grim slurp wl-clipboard xwayland-satellite xorg-xwayland|-|vespertine driftwm|.|drift dispatcher|-
+xdg-desktop-portal-management/xdg-desktop-portal|xdg-desktop-portal-management|xdg-desktop-portal|xdg-desktop-portal-gtk xdg-desktop-portal-gnome|-|-|.|xdg-desktop-portal|-
+xdg-desktop-portal-management/xdg-user-directories|xdg-desktop-portal-management|xdg-user-directories|-|-|-|-|-|xdg-user-directories/setup.sh

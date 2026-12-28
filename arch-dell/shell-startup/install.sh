@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# no packages, dotfiles only
-echo "ok: shell-startup has nothing to install"
+source "$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/lib.sh"
+module_install "shell-startup" "$@"

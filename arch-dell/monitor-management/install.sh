@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# pkgs: kanshi
-sudo pacman -S --needed --noconfirm kanshi
+source "$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/lib.sh"
+module_install "monitor-management" "$@"

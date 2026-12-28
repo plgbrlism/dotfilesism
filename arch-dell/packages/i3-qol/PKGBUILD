@@ -1,0 +1,23 @@
+pkgname=i3-qol
+pkgver=r5.1add616
+pkgrel=1
+_commit=1add616e259eede84d291633f1a7d8e2a47cc940
+pkgdesc="Autotiling and window swap helpers for i3 and sway"
+arch=('x86_64')
+url="https://github.com/plgbrlism/i3-qol"
+license=('GPL-3.0-or-later')
+depends=('glibc')
+makedepends=('gcc' 'make')
+options=('!debug' '!lto')
+source=("$pkgname-$pkgver.tar.gz::https://github.com/plgbrlism/i3-qol/archive/$_commit.tar.gz")
+sha256sums=('480d9f67ee0009e9d9fe1846137669fdadad674d8d70ccbcd4c0100aa55eb478')
+
+build() {
+  cd "$srcdir/$pkgname-$_commit"
+  make
+}
+
+package() {
+  cd "$srcdir/$pkgname-$_commit"
+  make install DESTDIR="$pkgdir" PREFIX=/usr
+}

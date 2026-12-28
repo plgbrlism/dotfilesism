@@ -1,0 +1,29 @@
+pkgname=driftwm
+pkgver=0.21.0
+pkgrel=1
+_commit=e97a9d04fa95fa10f8909ffb5ce103ee02e20a8e
+pkgdesc="Trackpad-first infinite canvas Wayland compositor"
+arch=('x86_64')
+url="https://github.com/plgbrlism/driftwm"
+license=('GPL-3.0-or-later')
+depends=('libdisplay-info' 'libinput' 'seatd' 'mesa' 'libxkbcommon')
+makedepends=('cargo' 'pkgconf' 'make')
+optdepends=(
+  'xwayland-satellite: run X11 applications'
+  'xdg-desktop-portal: screencasting and file pickers'
+  'grim: screenshots'
+  'slurp: region selection for screenshots'
+)
+options=('!debug' '!lto')
+source=("$pkgname-$pkgver.tar.gz::https://github.com/plgbrlism/driftwm/archive/$_commit.tar.gz")
+sha256sums=('2f5a36ee5a56b1beb137cb17a6932dcfb3789d252be18939176988a4f212145c')
+
+build() {
+  cd "$srcdir/$pkgname-$_commit"
+  cargo build --release --locked
+}
+
+package() {
+  cd "$srcdir/$pkgname-$_commit"
+  make install DESTDIR="$pkgdir" PREFIX=/usr
+}

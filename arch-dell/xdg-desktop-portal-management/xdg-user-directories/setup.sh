@@ -1,26 +1,17 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# 1. Update system defaults to only include essential directories
-sudo tee /etc/xdg/user-dirs.defaults > /dev/null << 'EOF'
-# Default settings for user directories
-#
-# The values are relative pathnames from the home directory and
-# will be translated on a per-path-element basis into the users locale
-DOWNLOAD=Downloads
-DOCUMENTS=Documents
-MUSIC=Music
-PICTURES=Pictures
-VIDEOS=Videos
-EOF
+source "$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)/lib.sh"
 
-# 2. Disable user-dirs-update globally
-sudo mkdir -p /etc/xdg
-echo "enabled=false" | sudo tee /etc/xdg/user-dirs.conf > /dev/null
+[ "$(id -u)" -ne 0 ] || die "run as a normal user, not root"
 
-# 3. Clean up user config and make it immutable to stop overwrites
-mkdir -p ~/.config
-cat > ~/.config/user-dirs.dirs << 'EOF'
+config_dir="${XDG_CONFIG_HOME:-$HOME/.config}"
+ensure_dir "$config_dir"
+
+backup_path "$config_dir/user-dirs.dirs"
+backup_path "$config_dir/user-dirs.conf"
+
+cat > "$config_dir/user-dirs.dirs" <<'EOF'
 XDG_DOWNLOAD_DIR="$HOME/Downloads"
 XDG_DOCUMENTS_DIR="$HOME/Documents"
 XDG_MUSIC_DIR="$HOME/Music"
@@ -28,10 +19,12 @@ XDG_PICTURES_DIR="$HOME/Pictures"
 XDG_VIDEOS_DIR="$HOME/Videos"
 EOF
 
-# Lock down the file against further modifications
-chmod 444 ~/.config/user-dirs.dirs
+cat > "$config_dir/user-dirs.conf" <<'EOF'
+enabled=false
+EOF
 
-# 4. Remove unwanted folders from home directory
-rm -rf ~/Public ~/Desktop ~/Templates ~/Projects
+for dir in Downloads Documents Music Pictures Videos; do
+  ensure_dir "$HOME/$dir"
+done
 
-echo "Cleanup complete! Unwanted XDG folders have been removed and system defaults updated."
+echo "done: user directories configured; existing folders left untouched"

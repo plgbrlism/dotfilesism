@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# pkgs: starship
-sudo pacman -S --needed --noconfirm starship
+source "$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/lib.sh"
+module_install "shell-prompt" "$@"

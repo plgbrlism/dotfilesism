@@ -240,7 +240,7 @@ shutting_down = []
 started = []
 theme_mode_changed = []
 wallpaper_changed = [
-    "$HOME/dotfilesism/arch-dell/wayland-desktop-shell/vespertine-niri/.config/vespertine-niri/vespertine/hooks/on-wallpaper-change.sh"
+    "$HOME/.config/vespertine-niri/vespertine/hooks/on-wallpaper-change.sh"
 ]
 wifi_disabled = []
 wifi_enabled = []
@@ -443,7 +443,7 @@ widget_order = [
 
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
         background = false
-        image_path = "/home/paul/Pictures/icons/a_man_with_blue_eyes_and_a_black_shirt.webp"
+        image_path = "~/Pictures/icons/a_man_with_blue_eyes_and_a_black_shirt.webp"
         opacity = 1.0
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
@@ -617,7 +617,7 @@ scale = 1.0
 
 [plugin_settings."noctalia/mpvpaper"]
 picker_placement = "floating"
-video_directory = "/home/paul/Pictures/git-wp/walls/animated"
+video_directory = "~/Pictures/git-wp/walls/animated"
 
 [plugins]
 auto_update = "none"
@@ -636,7 +636,7 @@ enabled = [ "noctalia/mpvpaper" ]
     name = "community"
 
 [shell]
-avatar_path = "/home/paul/Pictures/icons/a_man_with_black_hair_and_blue_eyes.webp"
+avatar_path = "~/Pictures/icons/a_man_with_black_hair_and_blue_eyes.webp"
 button_borders = false
 card_borders = false
 circular_avatar = true
@@ -769,7 +769,7 @@ umbriel_overview_type_to_launch_enabled = false
     confirm_region = true
     copy_on_close = false
     copy_to_clipboard = true
-    directory = "/home/paul/Pictures/Screenshots"
+    directory = "~/Pictures/Screenshots"
     filename_pattern = ""
     format = "png"
     freeze_screen = true
@@ -925,7 +925,7 @@ wallpaper_scheme = "m3-tonal-spot"
     enable_community_templates = false
 
 [wallpaper]
-directory = "/home/paul/.cache/rizzoo/url-images"
+directory = "~/.cache/rizzoo/url-images"
 directory_dark = ""
 directory_light = ""
 edge_smoothness = 0.30000001192092896

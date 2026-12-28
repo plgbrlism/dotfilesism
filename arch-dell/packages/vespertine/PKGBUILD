@@ -1,0 +1,40 @@
+pkgname=vespertine
+pkgver=0.0.4
+pkgrel=1
+_commit=1e191e7997b80d92b7db12424000c027d448034e
+pkgdesc="Native Wayland desktop shell built on Wayland and OpenGL ES"
+arch=('x86_64')
+url="https://github.com/plgbrlism/vespertine"
+license=('MIT')
+depends=(
+  'bash' 'cairo' 'curl' 'fontconfig' 'freetype2' 'glib2' 'glibc' 'harfbuzz'
+  'hicolor-icon-theme' 'jemalloc' 'libgcc' 'libglvnd' 'libical' 'libjxl'
+  'libpipewire' 'libqalculate' 'librsvg' 'libsecret' 'libsndfile' 'libsodium'
+  'libstdc++' 'libwebp' 'libwireplumber' 'libxkbcommon' 'libxml2' 'md4c'
+  'pam' 'polkit' 'pango' 'sdbus-cpp' 'tomlplusplus' 'wayland'
+)
+makedepends=('gcc' 'meson' 'ninja' 'pkgconf' 'wayland-protocols')
+options=('!debug' '!lto')
+source=("$pkgname-$pkgver.tar.gz::https://github.com/plgbrlism/vespertine/archive/$_commit.tar.gz")
+sha256sums=('4e70bbdc62b0cee8695177101c783a42bf30250ac0c0996998883c8d66c79ef4')
+
+prepare() {
+  cd "$srcdir/$pkgname-$_commit"
+  # The upstream compatibility symlink conflicts with the packaged noctalia shell.
+  sed -i "/^install_symlink('noctalia',$/,/^)/d" meson.build
+}
+
+build() {
+  cd "$srcdir/$pkgname-$_commit"
+  meson setup build \
+    --prefix=/usr \
+    --buildtype=release \
+    -Dtests=disabled \
+    -Dcpp_std=c++23
+  meson compile -C build
+}
+
+package() {
+  cd "$srcdir/$pkgname-$_commit"
+  DESTDIR="$pkgdir" meson install -C build --no-rebuild
+}

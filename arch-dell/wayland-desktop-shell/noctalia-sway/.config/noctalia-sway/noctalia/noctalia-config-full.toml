@@ -206,7 +206,7 @@ shutting_down = []
 started = []
 theme_mode_changed = []
 wallpaper_changed = [
-    "$HOME/dotfilesism/arch-dell/wayland-desktop-shell/noctalia-sway/.config/noctalia-sway/noctalia/hooks/on-wallpaper-change.sh"
+    "$HOME/.config/noctalia-sway/noctalia/hooks/on-wallpaper-change.sh"
 ]
 wifi_disabled = []
 wifi_enabled = []
@@ -415,7 +415,7 @@ enabled = []
 
 [shell]
 colorize_icons = true
-avatar_path = "/home/paul/Pictures/icons/a_man_with_black_hair_and_blue_eyes.webp"
+avatar_path = "~/Pictures/icons/a_man_with_black_hair_and_blue_eyes.webp"
 button_borders = false
 card_borders = false
 clipboard_auto_paste = "auto"
@@ -542,7 +542,7 @@ umbriel_overview_type_to_launch_enabled = false
     confirm_region = true
     copy_on_close = false
     copy_to_clipboard = true
-    directory = "/home/paul/Pictures/Screenshots"
+    directory = "~/Pictures/Screenshots"
     filename_pattern = ""
     format = "png"
     freeze_screen = true
@@ -693,7 +693,7 @@ wallpaper_scheme = "m3-tonal-spot"
     enable_community_templates = false
 
 [wallpaper]
-directory = "/home/paul/.cache/rizzoo/url-images"
+directory = "~/.cache/rizzoo/url-images"
 directory_dark = ""
 directory_light = ""
 edge_smoothness = 0.30000001192092896

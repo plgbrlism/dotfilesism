@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# pkgs: yazi
-sudo pacman -S --needed --noconfirm yazi
+source "$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/lib.sh"
+module_install "file-management" "$@"

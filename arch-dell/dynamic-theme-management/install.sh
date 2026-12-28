@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# aur: rizzoo
-command -v yay >/dev/null || { echo "error: yay missing" >&2; exit 1; }
-yay -S --needed --noconfirm rizzoo
+source "$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/lib.sh"
+module_install "dynamic-theme-management" "$@"

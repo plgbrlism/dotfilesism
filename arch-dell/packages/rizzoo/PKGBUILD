@@ -1,0 +1,23 @@
+pkgname=rizzoo
+pkgver=0.7.5
+pkgrel=1
+_commit=686d5267fe766969aa584b2bd99af847e9da2767
+pkgdesc="Cross-platform Material 3 Expressive color generation"
+arch=('x86_64')
+url="https://github.com/plgbrlism/rizzoo"
+license=('MIT')
+depends=('glibc' 'gcc-libs')
+makedepends=('cargo')
+options=('!debug' '!lto')
+source=("$pkgname-$pkgver.tar.gz::https://github.com/plgbrlism/rizzoo/archive/$_commit.tar.gz")
+sha256sums=('7be20dcbfc031f864971f1fceafd3d5378c56cac25a544070526450ce3519f73')
+
+build() {
+  cd "$srcdir/$pkgname-$_commit"
+  cargo build --release --locked --config 'profile.release.lto=false'
+}
+
+package() {
+  cd "$srcdir/$pkgname-$_commit"
+  install -Dm755 target/release/rizzoo "$pkgdir/usr/bin/rizzoo"
+}

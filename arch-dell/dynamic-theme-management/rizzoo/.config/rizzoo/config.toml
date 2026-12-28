@@ -85,16 +85,16 @@ output   = "~/.config/vespertine-niri/vespertine/palettes/rizzoo.json"
 template = "colors-dank.json"
 output   = "~/.config/dms/palettes/rizzoo.json"
  
-# mcq card builder (personal)
+# mcq card builder (personal project integration)
 [anki-cards]
 template = "mcq-anki.css"
 output   = "~/projects/anki-mcq-builder/static/_theme.css"
 
-# gtk mac-tahoe theme
+# gtk mac-tahoe theme (installed by system-themes/gtk/setup-gtk.sh)
 [mac-colors]
 template = "mac-colors.scss"
-output   = "~/dotfilesism/arch-dell/system-themes/gtk/mac-tahoe/MacTahoe-gtk-theme/src/sass/_colors.scss"
-post_hook = "~/dotfilesism/arch-dell/system-themes/gtk/mac-tahoe/reload.sh"
+output   = "~/.cache/rizzoo/mac-tahoe/_colors.scss"
+post_hook = '[ -x "$HOME/.local/share/mac-tahoe/reload.sh" ] && "$HOME/.local/share/mac-tahoe/reload.sh" || true'
 
 # qt theme
 [qt5ct]
