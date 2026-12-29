@@ -1,4 +1,4 @@
 [opener]
 edit = [
-  { run = 'micro "$@"', block = true, desc = "micro", for = "unix" },
+  { run = 'micro %s', block = true, desc = "micro", for = "unix" },
 ]
